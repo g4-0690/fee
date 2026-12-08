@@ -1,0 +1,7 @@
+React
+React ek JavaScript library hai jiska use website ka frontend banane ke liye hota hai. Isme components banakar website ka design aur functionality easily manage kar sakte hain.
+Caption - JavaScript, Components, UI, Props, Frontend.
+
+State
+State ka use website mein data store aur manage karne ke liye hota hai. Jab data change hota hai, toh React automatically UI update kar deta hai.
+Caption - Data, UI Update, Zustand, Hooks, Global State.
