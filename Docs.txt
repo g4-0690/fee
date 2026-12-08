@@ -1,56 +1,28 @@
 APP 1: Image Carousel
+Ye ek basic image slider hai jo Swiper library se banaya hai. Isme next/prev arrows aur neeche dots hain aur images automatically bhi change hoti hain.
 
-Ye ek simple image slider hai jo Swiper library use karke banaya hai. Isme images change karne ke liye next/previous arrows aur neeche dots hain. Images automatically bhi change hoti rehti hain.
+What I learned: Swiper se carousel banana kaafi easy hai. Navigation arrows ke liye, pagination dots ke liye aur autoplay automatically images change karne ke liye use hota hai. Loop true karne se images repeat hoti rehti hain. Styling ke liye separate CSS import karte hain.
 
-What I Learned:
-
-Is app se maine seekha ki Swiper use karke easily image carousel bana sakte hain. Arrows ke liye Navigation, dots ke liye Pagination aur automatic sliding ke liye Autoplay module use hota hai. Loop property se last image ke baad first image dobara aa jaati hai. Styling ke liye Swiper ki CSS files separately import karte hain.
-
-Why:
-
-Agar kisi website mein photo gallery ya products show karne hain toh Swiper kaafi useful hai. Humein khud se slider ka poora logic aur CSS likhne ki zarurat nahi padti.
-
+Why: Kisi bhi website mai images ya products show karne ke liye useful hai aur khud se jyada CSS aur JS likhne ki need nhi padti.
 
 APP 2: Student Management System
+Ye ek CRUD app hai jisme Supabase se login/signup hota hai. Isme students ko add, edit, delete, search aur sort kar sakte hain aur pagination bhi hai.
 
-Is app mein students ka record manage kar sakte hain. User login/signup kar sakta hai aur students ko add, edit, delete, search aur sort bhi kar sakta hai. Isme pagination ka feature bhi hai.
+What I learned: Zustand se global state manage karna seekha. useAuthStore mai login aur session ka logic hai aur useStudentStore mai student data aur Supabase queries hain. Protected routes se bina login kiye private pages open nhi hote. React Router routing ke liye aur Toastify success/error messages show karne ke liye use kiya hai. Searching, sorting aur pagination frontend pr hi hoti hai.
 
-What I Learned:
-
-Zustand se global state manage karna seekha. useAuthStore mein login aur session ka logic hai aur useStudentStore mein students ke data aur database operations ka logic hai.
-
-Protected routes se bina login kiye koi private page open nahi kar sakta. React Router se ek page se doosre page par navigate karte hain. Toastify se success aur error messages show hote hain. Searching, sorting aur pagination frontend par hi handle hoti hain.
-
-Why:
-
-Is app se samajh aaya ki actual management systems kaise kaam karte hain. Auth aur student data ke alag stores banane se code manage karna easy ho jata hai. Supabase use karne se separate backend banane ki zarurat bhi nahi padti.
-
+Why: Isse samajh aaya ki management dashboards kaise work karte hain. Alag alag stores banane se code manage karna easy ho jata hai aur Supabase ki wajah se separate backend bhi nhi banana padta.
 
 APP 3: Movies Discovery App
+Is app mai TMDB API se movies fetch karke show ki hain. Search box se movies search kar sakte hain aur neeche scroll karne pr aur movies load ho jaati hain.
 
-Is app mein TMDB API se movies ka data fetch karke show kiya hai. User kisi bhi movie ko search kar sakta hai aur neeche scroll karne par automatically aur movies load ho jaati hain.
+What I learned: Debouncing mai setTimeout use kiya hai taaki har letter type karne pr API call na ho. IntersectionObserver bottom element ko observe karta hai aur next page load karta hai. useRef se element ka reference store hota hai aur loadingRef duplicate API calls ko rokta hai. CSS grid aur auto-fit se responsive layout banaya hai. API key .env file mai rakhi hai.
 
-What I Learned:
-
-Debouncing mein setTimeout use kiya hai taaki har letter type karne par API call na ho.
-
-IntersectionObserver bottom element ko observe karta hai aur next page ka data load karwata hai. useRef se us element ka reference store kiya hai aur loadingRef se duplicate API requests ko rokte hain.
-
-CSS Grid aur auto-fit use karke responsive layout banaya hai. API key ko directly code mein likhne ki jagah .env file mein rakha hai.
-
-Why:
-
-Is app se API ka data fetch karna aur unnecessary API calls ko kam karna seekha. Infinite scrolling se baar-baar next page ka button press nahi karna padta, jisse user experience better hota hai.
-
+Why: Is app se API fetching aur unnecessary API calls ko reduce karna seekha. Infinite scroll se baar baar next page ka button bhi press nhi karna padta.
 
 NOTES APP IN SRC FOLDER
 
-1. Which files are there in Notes App?
-
+1. Which files are there in notes app?
 Ans:-
-
-Notes App ke src folder mein ye main files hain:
-
 App.jsx
 main.jsx
 Home.jsx
@@ -64,89 +36,47 @@ UseNotesStore.jsx
 supabaseClient.js
 index.css
 
-
 2. What is the need of those files?
-
 Ans:-
-
-main.jsx - App ko start karne ke liye.
-
-App.jsx - Saare pages aur unki routing manage karne ke liye.
-
-Home.jsx - Starting mein welcome page show karne ke liye.
-
+main.jsx - React app start karne ke liye.
+App.jsx - Pages aur routing manage karne ke liye.
+Home.jsx - Welcome page show karne ke liye.
 SignIn.jsx - User ko login karwane ke liye.
-
-SignUp.jsx - Naya account banane ke liye.
-
-Protected.jsx - Bina login ke Notes page open hone se rokne ke liye.
-
-Session.jsx - Check karne ke liye ki user pehle se logged in hai ya nahi.
-
-Notes.jsx - Notes show karne aur unhe add, edit aur delete karne ke liye.
-
-UseAuthStore.js - Login, signup, logout aur authentication state manage karne ke liye.
-
-UseNotesStore.jsx - Database se notes fetch karne aur CRUD operations perform karne ke liye.
-
-supabaseClient.js - React app ko Supabase ke saath connect karne ke liye.
-
-index.css - App ki styling aur design ke liye.
-
+SignUp.jsx - New account create karne ke liye.
+Protected.jsx - Bina login ke notes page access karne se rokne ke liye.
+Session.jsx - User ki login session check karne ke liye.
+Notes.jsx - Notes show, add, edit aur delete karne ke liye.
+UseAuthStore.js - Authentication aur user state manage karne ke liye.
+UseNotesStore.jsx - Notes ka data aur CRUD operations manage karne ke liye.
+supabaseClient.js - App ko Supabase se connect karne ke liye.
+index.css - App ki styling ke liye.
 
 3. Describe what is written there in each file?
-
 Ans:-
+main.jsx - Isme React app ko render karne ka code hai.
+App.jsx - Isme routes define kiye hain aur session checking aur toast ka setup hai.
+Home.jsx - Welcome message aur login button ka code hai.
+SignIn.jsx - Email aur password ki input fields hain jinse values lekar login function call hota hai.
+SignUp.jsx - Registration form aur new account create karne ka logic hai.
+Protected.jsx - If condition se check karta hai ki user logged in hai ya nhi.
+Session.jsx - Existing session check aur maintain karne ka logic hai.
+Notes.jsx - Notes ki input fields, list aur add, edit, delete aur logout buttons ka code hai.
+UseAuthStore.js - Zustand store hai jisme login, signup, logout aur session ke functions hain.
+UseNotesStore.jsx - Isme notes fetch, insert, update aur delete karne ki Supabase queries hain.
+supabaseClient.js - Supabase URL aur API key se connection initialize kiya hai.
+index.css - Colors, spacing, buttons aur layout ki CSS likhi hai.
 
-main.jsx - Isme React app ko render karne ka code hai jo App.jsx ko load karta hai.
-
-App.jsx - Isme saare pages ke routes define kiye hain. Saath mein session checking aur toast notifications ka setup bhi hai.
-
-Home.jsx - Isme welcome message aur login button ka code hai.
-
-SignIn.jsx - Isme email aur password ki input fields hain. User se values lekar login function call hota hai.
-
-SignUp.jsx - Isme registration form hai jo user ki details lekar naya account create karta hai.
-
-Protected.jsx - Isme condition lagayi hai jo check karti hai ki user logged in hai ya nahi.
-
-Session.jsx - Isme user ki existing session check aur maintain karne ka logic hai.
-
-Notes.jsx - Isme notes ki input fields, notes ki list aur add, edit, delete aur logout ke buttons ka code hai.
-
-UseAuthStore.js - Isme Zustand store banaya hai jiske andar login, signup, logout aur session manage karne ke functions hain.
-
-UseNotesStore.jsx - Isme Supabase se notes fetch, add, update aur delete karne ki queries likhi hain.
-
-supabaseClient.js - Isme Supabase URL aur API key use karke connection banaya hai.
-
-index.css - Isme app ke colors, buttons, spacing aur layout ki styling hai.
-
-
-4. Describe the flow of the system?
-
+4. Describe flow of the system?
 Ans:-
-
-1. Sabse pehle main.jsx se React app start hoti hai.
-
+1. Sabse pehle main.jsx se app start hoti hai.
 2. App.jsx routes ke according pages show karta hai.
-
-3. Starting mein user ko Home page dikhta hai.
-
-4. Agar user ka account nahi hai toh wo signup karke account bana sakta hai.
-
-5. User apna email aur password enter karke login karta hai.
-
-6. UseAuthStore.js login ki request Supabase ko bhejta hai.
-
-7. Login successful hone ke baad Protected.jsx user ko Notes page par jaane deta hai.
-
-8. Notes.jsx, UseNotesStore.jsx ki help se database mein saved notes fetch karta hai.
-
-9. User ko uske khud ke notes show hote hain.
-
-10. Ab user notes add, edit ya delete kar sakta hai.
-
-11. Jab bhi koi change hota hai, UseNotesStore.jsx database aur frontend dono par data update karta hai.
-
-12. Logout karne par user ki session end ho jaati hai aur notes app ki state se clear ho jaate hain.
+3. User ko home page dikhta hai.
+4. Agar account nhi hai toh user signup karta hai.
+5. User email aur password enter karke login karta hai.
+6. UseAuthStore.js login request Supabase ko send karta hai.
+7. Login successful hone pr Protected.jsx notes page access karne deta hai.
+8. Notes.jsx, UseNotesStore.jsx se notes fetch karwata hai.
+9. Supabase se logged in user ke notes fetch hote hain.
+10. User notes add, edit aur delete kar sakta hai.
+11. UseNotesStore.jsx database aur frontend dono pr data update karta hai.
+12. Logout karne pr session end ho jaati hai aur notes app ki state se clear ho jaate hain.
