@@ -1,0 +1,33 @@
+Q1. What is the project?
+
+Ans. Mere project ka naam CodeForge hai. Yeh React based online coding platform hai jisme students coding questions practice kar sakte hain aur online code write aur run kar sakte hain.
+
+Q2. What is the use of project?
+
+Ans. Is project ka main purpose Chitkara ke coding tests aur CE exams ki preparation ko easy banana hai. Students ek hi platform par coding practice aur apni problem solving skills improve kar sakte hain.
+
+Q3. Five functions of the project
+
+1. Online code editor
+2. Code execution
+3. Coding questions practice
+4. Questions ko search aur filter karna
+5. Questions ko sort karna
+
+Q4. JavaScript features and functions used
+
+1. Destructuring – Objects aur arrays se values extract karne ke liye.
+2. Search – Coding questions search karne ke liye.
+3. Sort – Questions ko order mein arrange karne ke liye.
+4. Map – Questions ki list display karne ke liye.
+5. Reduce – Multiple values se single result calculate karne ke liye.
+6. Slice – Array ka specific portion access karne ke liye.
+7. Filter – Requirements ke according questions filter karne ke liye.
+8. Spread – Arrays aur objects ko copy aur update karne ke liye.
+
+Q5. Project Checklist
+
+Routing – Different pages ke beech navigation.
+Notification – User ko success aur error messages show karna.
+Global State Management – Application ka shared data manage karna.
+Database Connection – Questions aur user data store aur retrieve karna.
